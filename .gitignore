@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.spec
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# 临时文件
+_tmp_*/
+*.log
+.DS_Store
+
+# 本地沉淀的数据（真实业务数据不入库，只保留示例）
+data/raw/
+data/structured/
+data/figures/
+
+# 注意：mcp/data/drug_pipeline.csv 是示例数据，保留
+# 真实药品数据请勿提交
